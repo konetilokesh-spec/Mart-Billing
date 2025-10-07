@@ -1,0 +1,53 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Ignore Python virtual environments
+venv/
+__pycache__/
+
+# Ignore common compiled or cache files
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+
+# Ignore environment files
+.env
+
+# Ignore node_modules for frontend (React/Vue/Angular etc.)
+frontend/node_modules/
+
+# But DO NOT ignore everything
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+*.log
+.env
+venv/
+Lib/
+Scripts/
+.env/
+*.bak
+*.swp
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Python packaging
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
